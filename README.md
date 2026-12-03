@@ -39,7 +39,7 @@ Entrenamiento balatro.ipynb
 
 ## Modelo
 
-`best.pt` es un modelo YOLO26n entrenado a una resolución de 1280. Reconoce 53 clases: las 52 cartas de la baraja y `Carta_Volteada`.
+`best.pt` es un modelo YOLO26n entrenado a una resolución de 1280. Reconoce las 52 cartas de la baraja.
 
 Se necesita `ultralytics` 8.4.45 o posterior.
 
