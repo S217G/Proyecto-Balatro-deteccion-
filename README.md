@@ -3,6 +3,7 @@
 Proyecto de visión por computador para el juego Balatro. Un modelo YOLO entrenado con capturas del juego reconoce el valor y el palo de las cartas.
 
 Dataset: https://drive.google.com/file/d/14eFPDZgUzgdku4ZVP6ejXH8sBzTO7G7S/view?usp=sharing
+Video Prueba Deteccion: https://drive.google.com/file/d/1NcRkeghjWr6Yqgz2d6LNIQRsFGl01zJA/view?usp=sharing
 
 ## Formas de uso
 
