@@ -2,7 +2,7 @@
 
 Proyecto de visión por computador para el juego Balatro. Un modelo YOLO entrenado con capturas del juego reconoce el valor y el palo de las cartas.
 
-Dataset: https://drive.google.com/drive/folders/1kMSBHG3xBHJos9hLqAqVrsynY_G8ikNS?usp=sharing
+Dataset: https://drive.google.com/file/d/14eFPDZgUzgdku4ZVP6ejXH8sBzTO7G7S/view?usp=sharing
 
 ## Formas de uso
 
@@ -39,7 +39,7 @@ Entrenamiento balatro.ipynb
 
 ## Modelo
 
-`best.pt` es un modelo YOLO26n entrenado a una resolución de 1280. Reconoce 53 clases: las 52 cartas de la baraja y `Carta_Volteada`.
+`best.pt` es un modelo YOLO26n entrenado a una resolución de 1280. Reconoce las 52 cartas de la baraja.
 
 Se necesita `ultralytics` 8.4.45 o posterior.
 
